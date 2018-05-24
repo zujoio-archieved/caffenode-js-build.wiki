@@ -69,8 +69,17 @@ will extract cuda folder which needs to move to actual CUDA installation
 `cp -r cuda/lib64/* /usr/local/cuda/lib64/`
 
 # Step 4: Install necessary dependencies to compile Caffe
+## Caffe Dependencies
 
 `apt install -y libsnappy-dev libatlas-base-dev libboost-all-dev libgflags-dev libprotobuf-dev protobuf-compiler libgoogle-glog-dev libhdf5-serial-dev libleveldb-dev liblmdb-dev libatlas-base-dev git cmake tar curl wget` 
+
+## Open Cv dependencies
+
+`apt install python-dev python-pip python3-dev python3-pip`
+
+`-H pip2 install -U pip numpy`
+
+`-H pip3 install -U pip numpy`
 
 # Step 5: Install Protobuf v2.5.0
 
