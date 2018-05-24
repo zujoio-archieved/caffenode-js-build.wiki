@@ -109,7 +109,7 @@ get into extracted directory and configure make
 `ldconfig`
 
 # Step:6 Install caffenode-js-build
-
+set CPU_ONLY = 1, for installing caffe with CPU mode (default mode) and CPU_ONLY = 0 for installing caffe with GPU mode.
 
 `npm install caffenode-js-build`
 
