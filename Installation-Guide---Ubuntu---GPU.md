@@ -1,6 +1,6 @@
 Follow steps to install caffe with GPU support
 
-# Step 1: Pr-Installation CUDA Verify drivers
+# Step 1: Pre Installation CUDA Verify drivers
 ## verify NVIDIA card installed
 following command displays details of card installed:
 
