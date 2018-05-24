@@ -71,7 +71,7 @@ will extract cuda folder which needs to move to actual CUDA installation
 # Step 4: Install necessary dependencies to compile Caffe
 ## Caffe Dependencies
 
-`apt install -y libsnappy-dev libatlas-base-dev libboost-all-dev libgflags-dev libprotobuf-dev protobuf-compiler libgoogle-glog-dev libhdf5-serial-dev libleveldb-dev liblmdb-dev libatlas-base-dev git cmake tar curl wget` 
+`apt install -y libsnappy-dev libatlas-base-dev libboost-all-dev libgflags-dev libprotobuf-dev protobuf-compiler libgoogle-glog-dev libhdf5-serial-dev libleveldb-dev liblmdb-dev libatlas-base-dev libopenblas-dev git cmake tar curl wget` 
 
 ## Open Cv dependencies
 
