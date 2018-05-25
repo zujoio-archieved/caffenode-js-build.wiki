@@ -77,6 +77,16 @@ will extract cuda folder which needs to move to actual CUDA installation
 
 `apt install python-dev python-pip python3-dev python3-pip`
 
+`sudo apt install build-essential libgtk-3-dev`
+
+`apt install -y zlib1g-dev libjpeg-dev libwebp-dev libpng-dev libtiff5-dev libjasper-dev libopenexr-dev libgdal-dev`
+
+`apt install -y libdc1394-22-dev libavcodec-dev libavformat-dev libswscale-dev libtheora-dev libvorbis-dev libxvidcore-dev libx264-dev yasm libopencore-amrnb-dev libopencore-amrwb-dev libv4l-dev libxine2-dev`
+
+`apt install -y libtbb-dev libeigen3-dev`
+
+`apt install -y doxygen`
+
 `-H pip2 install -U pip numpy`
 
 `-H pip3 install -U pip numpy`
