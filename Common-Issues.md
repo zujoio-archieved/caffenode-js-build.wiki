@@ -1,0 +1,1 @@
+1. [Undefined reference to google protobuf](https://github.com/BVLC/caffe/issues/3046)
